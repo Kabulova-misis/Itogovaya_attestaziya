@@ -1,0 +1,32 @@
+{
+  "dataset": "Fashion-MNIST",
+  "source": "https://github.com/zalandoresearch/fashion-mnist",
+  "n_train_official": 60000,
+  "n_test_official": 10000,
+  "n_total": 70000,
+  "image_size": [
+    28,
+    28
+  ],
+  "channels": 1,
+  "n_classes": 10,
+  "class_counts": {
+    "T-shirt/top": 7000,
+    "Trouser": 7000,
+    "Pullover": 7000,
+    "Dress": 7000,
+    "Coat": 7000,
+    "Sandal": 7000,
+    "Shirt": 7000,
+    "Sneaker": 7000,
+    "Bag": 7000,
+    "Ankle boot": 7000
+  },
+  "balanced": true,
+  "brightness_mean": 0.29010026589594784,
+  "brightness_std": 0.12768622762176568,
+  "contrast_mean": 0.32171494552493096,
+  "contrast_std": 0.08083568248102191,
+  "split": "70/15/15 stratified-by-seed over combined official sets",
+  "seed": 42
+}

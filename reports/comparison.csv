@@ -1,0 +1,3 @@
+name,architecture,lr,dropout,batch_size,val_accuracy,val_f1_macro,best_val_loss,epochs_run,train_sec,params_total,params_trainable,checkpoint
+cnn_lr1e-3_do0.3,simple_cnn,0.001,0.3,64,0.9265714285714286,0.9265253608333424,0.20788697449543647,32,1469.36,241546,241546,artifacts/cnn_lr1e-3_do0.3.pth
+resnet_lr1e-3_do0.5,resnet18,0.001,0.5,64,0.7728571428571429,0.7677297994391303,0.6709121708415804,12,2755.55,11310410,133898,artifacts/resnet_lr1e-3_do0.5.pth

@@ -1,0 +1,113 @@
+{
+  "n_errors": 741,
+  "error_rate": 0.07057142857142858,
+  "top_confused_pairs": [
+    {
+      "true": "Shirt",
+      "pred": "T-shirt/top",
+      "count": 106
+    },
+    {
+      "true": "T-shirt/top",
+      "pred": "Shirt",
+      "count": 75
+    },
+    {
+      "true": "Coat",
+      "pred": "Shirt",
+      "count": 67
+    },
+    {
+      "true": "Shirt",
+      "pred": "Pullover",
+      "count": 52
+    },
+    {
+      "true": "Pullover",
+      "pred": "Shirt",
+      "count": 43
+    },
+    {
+      "true": "Coat",
+      "pred": "Pullover",
+      "count": 41
+    },
+    {
+      "true": "Shirt",
+      "pred": "Coat",
+      "count": 40
+    },
+    {
+      "true": "Sneaker",
+      "pred": "Ankle boot",
+      "count": 37
+    }
+  ],
+  "high_confidence_errors": [
+    {
+      "index": 6397,
+      "true": "Shirt",
+      "pred": "Dress",
+      "true_prob": 3.696634666994214e-05,
+      "pred_prob": 0.999937891960144,
+      "margin": 0.9999009256134741
+    },
+    {
+      "index": 10246,
+      "true": "Coat",
+      "pred": "Shirt",
+      "true_prob": 0.0006454410031437874,
+      "pred_prob": 0.9992926120758057,
+      "margin": 0.9986471710726619
+    },
+    {
+      "index": 779,
+      "true": "Shirt",
+      "pred": "Pullover",
+      "true_prob": 0.0005239645252004266,
+      "pred_prob": 0.999138355255127,
+      "margin": 0.9986143907299265
+    },
+    {
+      "index": 3344,
+      "true": "T-shirt/top",
+      "pred": "Dress",
+      "true_prob": 0.0009754210477694869,
+      "pred_prob": 0.9989849925041199,
+      "margin": 0.9980095714563504
+    },
+    {
+      "index": 473,
+      "true": "Pullover",
+      "pred": "T-shirt/top",
+      "true_prob": 0.0010938566410914063,
+      "pred_prob": 0.9988090991973877,
+      "margin": 0.9977152425562963
+    },
+    {
+      "index": 7357,
+      "true": "T-shirt/top",
+      "pred": "Bag",
+      "true_prob": 0.0013324664905667305,
+      "pred_prob": 0.9985764026641846,
+      "margin": 0.9972439361736178
+    },
+    {
+      "index": 207,
+      "true": "Coat",
+      "pred": "Trouser",
+      "true_prob": 0.0006089392700232565,
+      "pred_prob": 0.9971262812614441,
+      "margin": 0.9965173419914208
+    },
+    {
+      "index": 2103,
+      "true": "Shirt",
+      "pred": "Pullover",
+      "true_prob": 0.0015549089293926954,
+      "pred_prob": 0.9977854490280151,
+      "margin": 0.9962305400986224
+    }
+  ],
+  "note": "Типичные путаницы — визуально близкие классы одежды (Shirt / T-shirt/top, Pullover / Coat)."
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fashion-MNIST — распознавание</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Распознавание одежды</h1>
+      <p class="sub">Fashion-MNIST · {{ info.architecture if info.architecture else "модель не загружена" }}</p>
+    </header>
+
+    <section class="panel">
+      <label class="file-label">
+        <input type="file" id="file" accept=".png,.jpg,.jpeg,image/png,image/jpeg" />
+        <span>Выбрать изображение (PNG / JPG)</span>
+      </label>
+      <p class="hint">
+        Модель обучена на Fashion-MNIST: светлый предмет на тёмном фоне, 28×28.
+        Фото на белом фоне инвертируются автоматически (можно отключить ниже).
+      </p>
+      <label class="invert-label">
+        Инверсия:
+        <select id="invert">
+          <option value="auto" selected>авто</option>
+          <option value="true">всегда</option>
+          <option value="false">никогда</option>
+        </select>
+      </label>
+      <div class="preview-row">
+        <img id="preview" alt="Превью" hidden />
+      </div>
+      <button id="run" type="button" disabled>Распознать</button>
+    </section>
+
+    <section class="panel" id="result" hidden>
+      <div class="verdict">
+        <div id="label" class="label"></div>
+        <div id="conf" class="conf"></div>
+      </div>
+      <h2>Топ-3</h2>
+      <ul id="top3"></ul>
+      <h2>Все классы</h2>
+      <canvas id="chart" width="480" height="220"></canvas>
+    </section>
+
+    <section class="panel meta">
+      <h2>Модель</h2>
+      {% if info.architecture %}
+      <dl class="model-meta">
+        <dt>Архитектура</dt>
+        <dd>{{ info.architecture }}, dropout {{ info.dropout }}, batch {{ info.batch_size }}</dd>
+        <dt>Классов</dt><dd>{{ info.num_classes }}</dd>
+        <dt>Accuracy (тест)</dt>
+        <dd>{% if info.metrics and info.metrics.accuracy is not none %}{{ "%.3f"|format(info.metrics.accuracy) }}{% else %}—{% endif %}</dd>
+        <dt>F1-macro (тест)</dt>
+        <dd>{% if info.metrics and info.metrics.f1_macro is not none %}{{ "%.3f"|format(info.metrics.f1_macro) }}{% else %}—{% endif %}</dd>
+        <dt>Устройство</dt><dd>{{ info.device }}</dd>
+      </dl>
+      {% else %}
+      <p class="hint">Модель не загружена.</p>
+      {% endif %}
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

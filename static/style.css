@@ -1,0 +1,87 @@
+:root {
+  --bg: #f3efe6;
+  --ink: #1c2430;
+  --accent: #0f6a5a;
+  --panel: #fffdf8;
+  --line: #d7d0c3;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 0%, #e7f2ee 0%, transparent 45%),
+    radial-gradient(circle at 90% 20%, #efe6d6 0%, transparent 40%),
+    var(--bg);
+  min-height: 100vh;
+}
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.9rem;
+  letter-spacing: -0.02em;
+}
+.sub { margin: 0 0 1.5rem; color: #5a6472; }
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+.file-label {
+  display: inline-flex;
+  gap: 0.75rem;
+  align-items: center;
+  cursor: pointer;
+  border: 1px dashed var(--accent);
+  padding: 0.85rem 1rem;
+  color: var(--accent);
+}
+.file-label input { display: none; }
+.preview-row { margin: 1rem 0; }
+#preview {
+  max-width: 220px;
+  max-height: 220px;
+  border: 1px solid var(--line);
+  background: #111;
+  image-rendering: pixelated;
+}
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+.hint { color: #5a6472; font-size: 0.9rem; margin: 0.75rem 0; line-height: 1.4; }
+.invert-label { display: block; margin: 0.5rem 0 1rem; color: #5a6472; }
+.invert-label select { margin-left: 0.4rem; padding: 0.25rem 0.5rem; }
+.verdict { margin-bottom: 1rem; }
+.label { font-size: 1.8rem; font-weight: 700; }
+.conf { color: #5a6472; }
+#top3 { padding-left: 1.1rem; }
+.meta pre {
+  white-space: pre-wrap;
+  font-size: 0.85rem;
+  background: #f7f4ee;
+  padding: 0.75rem;
+  overflow: auto;
+}
+.model-meta {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.92rem;
+}
+.model-meta dt { color: #5a6472; margin: 0; }
+.model-meta dd { margin: 0; }
+h2 { font-size: 1.05rem; margin: 1rem 0 0.5rem; }

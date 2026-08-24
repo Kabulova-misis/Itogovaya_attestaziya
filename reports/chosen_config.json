@@ -1,0 +1,24 @@
+{
+  "architecture": "simple_cnn",
+  "dropout": 0.3,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "num_classes": 10,
+  "seed": 42,
+  "image_size": 28,
+  "resnet_image_size": 64,
+  "model_path": "artifacts/best_model.pth",
+  "winner_name": "cnn_lr1e-3_do0.3",
+  "val_f1_macro": 0.9265253608333424,
+  "test_accuracy": 0.9294285714285714,
+  "test_f1_macro": 0.9290625674691533,
+  "inference_latency_ms": 0.565,
+  "normalize_mean": 0.286,
+  "normalize_std": 0.353,
+  "split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "dataset": "Fashion-MNIST"
+}

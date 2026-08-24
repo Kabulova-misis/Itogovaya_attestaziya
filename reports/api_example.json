@@ -1,0 +1,19 @@
+{
+  "predicted_class": "Shirt",
+  "confidence": 0.967,
+  "inverted": false,
+  "top3": [
+    {
+      "class": "Shirt",
+      "probability": 0.967
+    },
+    {
+      "class": "T-shirt/top",
+      "probability": 0.024
+    },
+    {
+      "class": "Pullover",
+      "probability": 0.005
+    }
+  ]
+}
